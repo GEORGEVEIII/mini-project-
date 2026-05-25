@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products - Smooth Scorpion Inc.</title>
+  <meta name="description" content="Shop premium, durable snowboarding fan merch.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">Smooth Scorpion</a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link active">Shop Gear</a>
+      <a href="blog.html" class="nav-link">Stories</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link cart-link">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <section class="section">
+    <div class="container">
+      <h1 style="text-align: center; margin-bottom: 3rem;">Premium Snowboarding Gear</h1>
+      
+      <div class="grid">
+        <!-- Product 1 -->
+        <div class="card">
+          <div class="card-img-wrapper">
+            <img src="images/product_helmet.png" alt="Sleek Black Helmet with vibrant reflections" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Apex Titanium Helmet</h3>
+            <p class="card-price">$149.99</p>
+            <p style="color: var(--color-text-muted); font-size: 1.1rem;">Incredibly lightweight yet durable. Engineered for maximum safety with a sleek black finish and icy blue glow.</p>
+            <div class="form-group" style="margin-top: 1rem;">
+              <label for="size-helmet" style="font-size: 1rem; color: var(--color-text-muted);">Size</label>
+              <select id="size-helmet" class="form-control" style="padding: 0.5rem; font-size: 1rem; background: #222;">
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M" selected>M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </div>
+            <button class="btn btn-secondary" style="width: 100%; margin-top: 1rem;" onclick="addToCart('helmet', 'Apex Titanium Helmet', 149.99, 'images/product_helmet.png', 'size-helmet')">Add to Cart</button>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card">
+          <div class="card-img-wrapper">
+            <img src="images/product_jacket.png" alt="Premium Snowboarding Jacket with Neon Orange accents" class="card-img">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">Thermal Edge Jacket</h3>
+            <p class="card-price">$289.99</p>
+            <p style="color: var(--color-text-muted); font-size: 1.1rem;">Ultimate weather resistance wrapped in a premium black shell with high-visibility neon orange accents.</p>
+            <div class="form-group" style="margin-top: 1rem;">
+              <label for="size-jacket" style="font-size: 1rem; color: var(--color-text-muted);">Size</label>
+              <select id="size-jacket" class="form-control" style="padding: 0.5rem; font-size: 1rem; background: #222;">
+                <option value="XS">XS</option>
+                <option value="S">S</option>
+                <option value="M" selected>M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+                <option value="XXL">XXL</option>
+              </select>
+            </div>
+            <button class="btn btn-secondary" style="width: 100%; margin-top: 1rem;" onclick="addToCart('jacket', 'Thermal Edge Jacket', 289.99, 'images/product_jacket.png', 'size-jacket')">Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" style="margin-top: 5rem;">
+    <div class="container">
+      <div class="footer-logo">Smooth Scorpion</div>
+      <p>&copy; 2026 Smooth Scorpion Inc. All rights reserved. Worldwide Reach.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

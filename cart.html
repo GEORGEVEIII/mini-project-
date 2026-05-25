@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Smooth Scorpion Inc.</title>
+  <meta name="description" content="View and manage the items in your shopping cart.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <nav class="navbar">
+    <a href="index.html" class="nav-brand">Smooth Scorpion</a>
+    <div class="nav-links">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Shop Gear</a>
+      <a href="blog.html" class="nav-link">Stories</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="cart.html" class="nav-link active cart-link">Cart (<span class="cart-count">0</span>)</a>
+    </div>
+  </nav>
+
+  <section class="section" style="min-height: 50vh;">
+    <div class="container" style="max-width: 800px;">
+      <h1 style="text-align: center; margin-bottom: 2rem;">Your Shopping Cart</h1>
+      
+      <div id="cart-container" style="background: var(--color-surface); padding: 3rem; border-radius: var(--radius-lg); border: 1px solid #333; text-align: center;">
+        <!-- Cart will be rendered here by JS -->
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" style="margin-top: 5rem; position: relative; bottom: 0; width: 100%;">
+    <div class="container">
+      <div class="footer-logo">Smooth Scorpion</div>
+      <p>&copy; 2026 Smooth Scorpion Inc. All rights reserved. Worldwide Reach.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
